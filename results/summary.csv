@@ -1,0 +1,14 @@
+test,tool,metric,value
+Val-01,Autopsy,deleted_entries_all (valid runs),3254
+Val-01,Autopsy,deleted_jpg (valid runs),27
+Val-01,Autopsy,carved_files (valid runs),1073
+Val-01,Autopsy,carved_jpg_hash_match,1
+Val-01,Autopsy,sample_sd,0
+Val-01,Autopsy,original_run1_deleted_entries_all (excluded),2181
+Val-01,Autopsy,original_run1_carved (excluded),0
+Val-01,FTK Imager,deleted_jpg_recycle_bin,2
+Val-01,FTK Imager,sample_sd,0
+Val-03,Autopsy,mean_seconds,17.68
+Val-03,Autopsy,sample_sd_seconds,0.47
+Val-03,FTK Imager,mean_seconds,3.19
+Val-03,FTK Imager,sample_sd_seconds,0.30
